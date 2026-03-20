@@ -1,0 +1,280 @@
+<!DOCTYPE html><html class="light" lang="vi"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;600;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-background": "#191c1d",
+              "primary-fixed-dim": "#adc8f2",
+              "secondary-fixed": "#d4e4f6",
+              "error-container": "#ffdad6",
+              "on-tertiary-container": "#a78541",
+              "primary-fixed": "#d3e3ff",
+              "inverse-surface": "#2e3132",
+              "on-primary-container": "#708bb2",
+              "surface-container-high": "#e7e8e9",
+              "on-error-container": "#93000a",
+              "surface-container": "#edeeef",
+              "on-surface": "#191c1d",
+              "surface-container-lowest": "#ffffff",
+              "surface-dim": "#d9dadb",
+              "surface-variant": "#e1e3e4",
+              "on-secondary-fixed": "#0d1d2a",
+              "secondary-container": "#d1e1f4",
+              "tertiary": "#130b00",
+              "on-error": "#ffffff",
+              "outline": "#74777f",
+              "primary-container": "#002344",
+              "inverse-primary": "#adc8f2",
+              "on-primary-fixed": "#001c38",
+              "on-primary-fixed-variant": "#2c486b",
+              "on-secondary-container": "#556474",
+              "outline-variant": "#c3c6cf",
+              "surface": "#f8f9fa",
+              "secondary": "#50606f",
+              "primary": "#000c1e",
+              "surface-container-highest": "#e1e3e4",
+              "tertiary-container": "#2f2000",
+              "on-surface-variant": "#43474e",
+              "on-tertiary-fixed": "#261900",
+              "surface-tint": "#456084",
+              "surface-container-low": "#f3f4f5",
+              "on-tertiary": "#ffffff",
+              "surface-bright": "#f8f9fa",
+              "inverse-on-surface": "#f0f1f2",
+              "on-secondary-fixed-variant": "#394857",
+              "on-tertiary-fixed-variant": "#5d4201",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed-dim": "#e9c176",
+              "secondary-fixed-dim": "#b8c8da",
+              "tertiary-fixed": "#ffdea5",
+              "error": "#ba1a1a",
+              "background": "#f8f9fa",
+              "on-primary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #000c1e 0%, #002344 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-tertiary-fixed selection:text-tertiary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-slate-950/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto">
+<div class="font-headline font-bold text-2xl tracking-tighter text-slate-900 dark:text-slate-50" style="">
+                The Editorial Authority
+            </div>
+<div class="hidden md:flex gap-12">
+<a class="font-headline italic text-lg tracking-tight text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-colors" href="#expertise" style="">Expertise</a>
+<a class="font-headline italic text-lg tracking-tight text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-colors" href="#philosophy" style="">Philosophy</a>
+<a class="font-headline italic text-lg tracking-tight text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-colors" href="#portfolio" style="">Cổ điển</a>
+<a class="font-headline italic text-lg tracking-tight text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-colors" href="#consultancy" style="">Consultancy</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-2 font-label uppercase tracking-widest text-xs hover:border-b-2 hover:border-tertiary-fixed-dim transition-all duration-300" style="">
+                Inquire
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative pt-32 pb-20 md:pt-48 md:pb-40 hero-gradient overflow-hidden">
+<div class="max-w-screen-2xl mx-auto px-8 grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-7 z-10">
+<span class="inline-block font-label text-tertiary-fixed-dim tracking-[0.3em] uppercase mb-6" style="">Expertise &amp; Legacy</span>
+<h1 class="font-headline text-5xl md:text-7xl text-on-primary leading-tight mb-8" style="">
+                    Chuyên gia F&amp;B Cao cấp - <br>
+<span class="italic font-light" style="">35 năm kinh nghiệm</span> tại Châu Âu
+                </h1>
+<p class="text-on-primary-container text-lg md:text-xl max-w-xl leading-relaxed mb-10 font-light" style="">
+                    Nâng tầm tiêu chuẩn ẩm thực và vận hành với tri thức từ những nhà hàng Michelin danh giá nhất tại Pháp, Ý và Thụy Sĩ.
+                </p>
+<div class="flex items-center gap-8">
+<button class="bg-tertiary-fixed text-on-tertiary-fixed px-10 py-4 font-label uppercase tracking-widest text-sm hover:opacity-90 transition-opacity" style="">
+                        Đặt lịch tư vấn
+                    </button>
+<div class="h-[1px] w-20 bg-outline-variant/30 hidden md:block"></div>
+</div>
+</div>
+<div class="md:col-span-5 relative">
+<div class="aspect-[4/5] bg-surface-container-high overflow-hidden rounded-md grayscale hover:grayscale-0 transition-all duration-700 shadow-2xl">
+<img alt="F&amp;B Expert Portrait" class="w-full h-full object-cover" data-alt="Professional mature male expert in elegant suit" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3Fd9bHH7ERb0GEa1qGHpTYSHWMoJs_Nj226vRP0stDpzb5JCjX7sAfZz5YYAToRLewVNRUjDPGgf6PwzRGPVzAdzqLhGl58nHRwvkqbFGV738Zhl8lPnKBI6YJiJxyLq0AWvyTQRaR_B3GF6TqxaFBwm_-uWHhVJlQ7q1psF0JVK7fvey0LBZy9F3OORqVCHIB-zxUOmde375hIILrGwIUxE-FCyh-5KtanSgeGNhqqsx1oei4zG0fkVvawL07NbQyaIxu8zlLVTA" style="">
+</div>
+<div class="absolute -bottom-6 -left-6 bg-surface p-8 shadow-xl hidden md:block">
+<p class="font-headline italic text-2xl text-primary" style="">"L'art de vivre"</p>
+</div>
+</div>
+</div>
+</header>
+<!-- Storytelling Section -->
+<section class="py-40 bg-surface" id="philosophy">
+<div class="max-w-4xl mx-auto px-8">
+<div class="flex items-start gap-4 mb-12">
+<div class="w-1 bg-tertiary-container h-16 shrink-0"></div>
+<h2 class="font-headline text-4xl text-primary" style="">Hành trình ba thập kỷ kiến tạo tinh hoa</h2>
+</div>
+<div class="space-y-8 text-on-surface-variant text-lg leading-relaxed">
+<p class="" style="">Khởi đầu từ những căn bếp cổ điển tại Lyon, hành trình của tôi là sự giao thoa giữa kỷ luật nghiêm ngặt của nghệ thuật ẩm thực Pháp và tư duy quản trị hiện đại của Châu Âu. 35 năm không chỉ là những con số, đó là hàng ngàn giờ phục vụ những vị khách khó tính nhất và vận hành những hệ thống phức tạp.</p>
+<p class="font-headline italic text-2xl text-primary py-8 border-y border-outline-variant/15 text-center" style="">
+                    "Trong ngành F&amp;B, sự hoàn hảo không nằm ở những điều lớn lao, mà ở sự tinh tế trong từng chi tiết nhỏ nhất được lặp đi lặp lại một cách kiên định."
+                </p>
+<p class="" style="">Tôi tin rằng mỗi nhà hàng là một thực thể sống, nơi Menu không chỉ là món ăn mà là một câu chuyện, và nhân viên không chỉ là người phục vụ mà là những đại sứ văn hóa. Sứ mệnh của tôi là mang những tiêu chuẩn quốc tế này về Việt Nam, giúp các doanh nghiệp F&amp;B bản địa vươn tầm thế giới.</p>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-40 bg-surface-container-low" id="expertise">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="mb-20">
+<span class="font-label text-primary tracking-widest uppercase text-xs" style="">Phạm vi chuyên môn</span>
+<h2 class="font-headline text-4xl text-primary mt-4" style="">Giải pháp Tư vấn Toàn diện</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-outline-variant/15">
+<!-- Consultancy -->
+<div class="bg-surface p-12 hover:bg-surface-bright transition-colors group">
+<span class="material-symbols-outlined text-4xl text-primary mb-8" data-icon="business_center" style="">business_center</span>
+<h3 class="font-headline text-xl mb-4 group-hover:text-tertiary-fixed-dim transition-colors" style="">Consultancy</h3>
+<p class="text-on-surface-variant font-light leading-relaxed" style="">Chiến lược kinh doanh và tái cấu trúc mô hình vận hành cho các chuỗi F&amp;B cao cấp.</p>
+</div>
+<!-- Staff Training -->
+<div class="bg-surface p-12 hover:bg-surface-bright transition-colors group">
+<span class="material-symbols-outlined text-4xl text-primary mb-8" data-icon="school" style="">school</span>
+<h3 class="font-headline text-xl mb-4 group-hover:text-tertiary-fixed-dim transition-colors" style="">Staff Training</h3>
+<p class="text-on-surface-variant font-light leading-relaxed" style="">Đào tạo kỹ năng phục vụ Fine Dining và tư duy làm nghề chuyên nghiệp theo chuẩn Châu Âu.</p>
+</div>
+<!-- Menu Design -->
+<div class="bg-surface p-12 hover:bg-surface-bright transition-colors group">
+<span class="material-symbols-outlined text-4xl text-primary mb-8" data-icon="restaurant_menu" style="">restaurant_menu</span>
+<h3 class="font-headline text-xl mb-4 group-hover:text-tertiary-fixed-dim transition-colors" style="">Menu Design</h3>
+<p class="text-on-surface-variant font-light leading-relaxed" style="">Thiết kế thực đơn tối ưu hóa chi phí nguyên liệu và trải nghiệm vị giác độc bản.</p>
+</div>
+<!-- Operations -->
+<div class="bg-surface p-12 hover:bg-surface-bright transition-colors group">
+<span class="material-symbols-outlined text-4xl text-primary mb-8" data-icon="settings_input_component" style="">settings_input_component</span>
+<h3 class="font-headline text-xl mb-4 group-hover:text-tertiary-fixed-dim transition-colors" style="">Operations</h3>
+<p class="text-on-surface-variant font-light leading-relaxed" style="">Quản trị vận hành, kiểm soát chất lượng và quy trình hậu cần tinh gọn (Lean Kitchen).</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio Bento Grid -->
+<section class="py-40 bg-surface" id="portfolio">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+<div>
+<span class="font-label text-primary tracking-widest uppercase text-xs" style="">Vintages &amp; Projects</span>
+<h2 class="font-headline text-4xl text-primary mt-4" style="">Dự án tiêu biểu</h2>
+</div>
+<p class="max-w-md text-on-surface-variant font-light" style="">Một cái nhìn thoáng qua về những di sản mà tôi đã góp phần xây dựng và phát triển qua nhiều thập kỷ.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 grid-rows-2 gap-4 h-auto md:h-[800px]">
+<div class="md:col-span-8 md:row-span-1 relative group overflow-hidden rounded-sm bg-primary">
+<img alt="Luxury Bar" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 group-hover:scale-105 transition-all duration-700" data-alt="Modern high-end cocktail bar interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVLn3RO_nF1tDeaOS3gVAqFO6Q-8KL5A6X5YJ0TYNr_NqtrTh6rYh8PAHxaPG-g2H_h-hPRIatP-rW-7Yw72RKPUGp0WRL4xgMZl-6ePJ0a3hG6G5A8fHU15Ug-bBDS2F5jeix_cRLfYvIriay-qX9JLVPWlRMefATPDULzOCkVSP9-ru7coy3fwb0LqaJDGGFm_0qbw-p2GybirxcjtG5Nm6EVQewe8EFuj52KQ5iark_UuMQwjDBajfHENS8qUgZDTe9z0kVhpjU" style="">
+<div class="absolute bottom-8 left-8">
+<span class="font-label text-tertiary-fixed text-[10px] tracking-widest" style="">Geneva, Switzerland</span>
+<h4 class="font-headline text-2xl text-on-primary" style="">Le Grand Bar de l'Est</h4>
+</div>
+</div>
+<div class="md:col-span-4 md:row-span-2 relative group overflow-hidden rounded-sm bg-primary">
+<img alt="Michelin Kitchen" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 group-hover:scale-105 transition-all duration-700" data-alt="Chefs working in a high-end commercial kitchen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD08T6HiQS7t33DLzZ892FMVMkEhUwzyufqVyoS3zK996pfIXQ0RUETBS2jSQs8wyfNqvrZ6fh2XlwhafIUIH2kpuWftwSPiESGsia-W1rxbKokrFhq_0A3-BpVKcM4YfMedtTy6yQuPS0bRvu3h2abMk5jyclTutl3YAvnGZNZhu5MKgwz1_DzOeYsnSnJzPKt_dK-8Oaqyle1m9YxEPAhUByI4RkncBibfL0l0ZnSaAj0viaZeMFOkO3YZvk9L0MLKmoMXmoaWMeO" style="">
+<div class="absolute bottom-8 left-8">
+<span class="font-label text-tertiary-fixed text-[10px] tracking-widest" style="">Paris, France</span>
+<h4 class="font-headline text-2xl text-on-primary" style="">L'Atelier des Sens</h4>
+</div>
+</div>
+<div class="md:col-span-4 md:row-span-1 relative group overflow-hidden rounded-sm bg-primary">
+<img alt="Wine Cellar" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 group-hover:scale-105 transition-all duration-700" data-alt="Exquisite wooden wine cellar with premium bottles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQAhMe-PFD8NLT97IDjNgUi0CAmebKCSiQpt50Lx4-3piobdu2yny5ydnNFRAluGB-v2dZybS9lTSm2lG8DBPsWT4fPFAb6ZokXs2nJhls2kADKpWgwZzWOuR3s41_8fRVX1oLY_oDHFZnwKtLm2NKqMEFW04tvYrGp1OKNGnxm9Qik9WcsRtF4rYPcuAu0_OcsXaZUo5SHaSdgrCC4j3P5b4wOYPMWnvVJW93X-TkNo9kdTHLXJfo0FXuG0Q1Mm5Yiq9oIA3iePu1" style="">
+<div class="absolute bottom-8 left-8">
+<span class="font-label text-tertiary-fixed text-[10px] tracking-widest" style="">Tuscany, Italy</span>
+<h4 class="font-headline text-2xl text-on-primary" style="">Villa di Monte</h4>
+</div>
+</div>
+<div class="md:col-span-4 md:row-span-1 relative group overflow-hidden rounded-sm bg-primary">
+<img alt="Fine Dining Table" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 group-hover:scale-105 transition-all duration-700" data-alt="Elegant restaurant table setting with white linen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAea_yirzBVy7SkJyOq3ty13wb_gpNOaom-dGnuE4ezYLpje6RQrvM_I0QN3scf6-2U2yZeq1JptrNmlDfGmDnJZIrtZ1LsB_eh3x188_FRokzskae--573TfOkJUcZDzEqr9jmsv7w9Si07ZjKSE-wtkO-yxZ9cg45lqlcG30sSQgd_yeKmmCaVWN9yezT3TkyOijy1jqE-U3U0weXiiO7-mWKQphJc6tKzvJ6bPt27Yy2PLw_y6lp3tEzrqiqDILZzGSuFdYH7jeb" style="">
+<div class="absolute bottom-8 left-8">
+<span class="font-label text-tertiary-fixed text-[10px] tracking-widest" style="">Ho Chi Minh City, VN</span>
+<h4 class="font-headline text-2xl text-on-primary" style="">The Heritage Room</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-40 bg-primary-container" id="consultancy">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-20">
+<div>
+<h2 class="font-headline text-4xl md:text-5xl text-on-primary mb-8 leading-tight" style="">Bắt đầu câu chuyện thành công của bạn</h2>
+<p class="text-on-primary-container text-lg font-light mb-12" style="">Tôi luôn sẵn lòng lắng nghe những ý tưởng táo bạo và những thách thức trong vận hành của bạn. Hãy cùng nhau kiến tạo những trải nghiệm ẩm thực vô song.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-6 group cursor-pointer">
+<div class="w-12 h-12 flex items-center justify-center border border-outline-variant/30 group-hover:border-tertiary-fixed-dim transition-colors">
+<span class="material-symbols-outlined text-on-primary" data-icon="mail" style="">mail</span>
+</div>
+<span class="text-on-primary font-light text-lg" style="">expert@editorialauthority.com</span>
+</div>
+<div class="flex items-center gap-6 group cursor-pointer">
+<div class="w-12 h-12 flex items-center justify-center border border-outline-variant/30 group-hover:border-tertiary-fixed-dim transition-colors">
+<span class="material-symbols-outlined text-on-primary" data-icon="call" style="">call</span>
+</div>
+<span class="text-on-primary font-light text-lg" style="">+84 (0) 90 123 4567</span>
+</div>
+</div>
+</div>
+<div class="bg-surface p-12 shadow-2xl">
+<form class="space-y-8">
+<div>
+<label class="font-label text-[10px] uppercase tracking-widest text-secondary block mb-2" style="">Họ và tên</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary px-0 py-2 text-primary font-light placeholder:text-outline-variant/50" placeholder="Nguyễn Văn A" type="text">
+</div>
+<div>
+<label class="font-label text-[10px] uppercase tracking-widest text-secondary block mb-2" style="">Email doanh nghiệp</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary px-0 py-2 text-primary font-light placeholder:text-outline-variant/50" placeholder="ceo@company.com" type="email">
+</div>
+<div>
+<label class="font-label text-[10px] uppercase tracking-widest text-secondary block mb-2" style="">Lời nhắn</label>
+<textarea class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary px-0 py-2 text-primary font-light placeholder:text-outline-variant/50 resize-none" placeholder="Hãy mô tả ngắn gọn về dự án của bạn..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 font-label uppercase tracking-widest text-xs hover:border-b-2 hover:border-tertiary-fixed-dim transition-all" type="submit" style="">
+                            Gửi yêu cầu tư vấn
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-950 dark:bg-black w-full border-t border-slate-800">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full gap-8 max-w-screen-2xl mx-auto">
+<div class="font-notoSerif text-xl text-white" style="">The Digital Sommelier</div>
+<div class="flex gap-8">
+<a class="font-manrope text-xs uppercase tracking-widest text-slate-500 hover:text-amber-200 transition-colors" href="#" style="">Legal</a>
+<a class="font-manrope text-xs uppercase tracking-widest text-slate-500 hover:text-amber-200 transition-colors" href="#" style="">Privacy</a>
+<a class="font-manrope text-xs uppercase tracking-widest text-slate-500 hover:text-amber-200 transition-colors" href="#" style="">Terms</a>
+<a class="font-manrope text-xs uppercase tracking-widest text-slate-500 hover:text-amber-200 transition-colors" href="#" style="">Press Kit</a>
+</div>
+<div class="text-slate-400 dark:text-slate-500 font-manrope text-xs uppercase tracking-widest" style="">
+                © 2024 The Digital Sommelier. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>
